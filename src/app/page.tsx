@@ -14,7 +14,7 @@ export default function Home() {
         Skip to content
       </a>
       <div className={`portfolio-layout ${styles.layout}`}>
-        <header className="sidebar">
+        <header className={`sidebar ${styles.sidebar}`}>
           <div className={styles.sidebarIntro}>
             <h1 className={styles.name}>Leila Sosa Gonzalez</h1>
             <p className="role">Frontend Engineer</p>

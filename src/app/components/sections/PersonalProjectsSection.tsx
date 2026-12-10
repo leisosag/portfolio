@@ -22,11 +22,11 @@ const projects = [
 export default function PersonalProjectsSection() {
   return (
     <Section sectionId="personal-projects" title="Personal Projects">
-      <ul className="personal-projects-list" role="list">
+      <ul className="personal-projects__list" role="list">
         {projects.map(({ name, url, description, technologies }) => (
           <li key={name}>
-            <article className="personal-project-card">
-              <h3 className="personal-project-title">
+            <article className="personal-project__card">
+              <h3 className="personal-project__title">
                 {url ? (
                   <a href={url} target="_blank">
                     {name}
@@ -39,8 +39,10 @@ export default function PersonalProjectsSection() {
                   name
                 )}
               </h3>
-              <p className="personal-project-description">{description}</p>
-              <p className="personal-project-technologies">{technologies.join(' · ')}</p>
+              <p className="personal-project__description">{description}</p>
+              <p className="personal-project__technologies">
+                {technologies.join(' · ')}
+              </p>
             </article>
           </li>
         ))}

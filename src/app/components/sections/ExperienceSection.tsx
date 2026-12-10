@@ -19,19 +19,22 @@ const roles = [
     company: 'Bigbox',
     role: 'Frontend Developer',
     dates: 'Apr 2021 – Oct 2021',
-    description: 'Developed frontend features for an e-commerce platform using Vue.',
+    description:
+      'Developed frontend features for an e-commerce platform using Vue.',
   },
 ];
 
 export default function ExperienceSection() {
   return (
     <Section sectionId="experience" title="Experience">
-      <ol className="experience-list">
+      <ol className="experience__list">
         {roles.map(({ company, role, dates, description }) => (
-          <li className="experience-entry" key={company}>
-            <p className="experience-date">{dates}</p>
+          <li className="experience__entry" key={company}>
+            <p className="experience__date">{dates}</p>
             <div>
-              <h3>{company} <span>· {role}</span></h3>
+              <h3>
+                {company} <span>· {role}</span>
+              </h3>
               <p>{description}</p>
             </div>
           </li>
