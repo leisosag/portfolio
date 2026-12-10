@@ -1,5 +1,6 @@
 import AboutSection from '@/components/sections/AboutSection';
 import ExperienceSection from '@/components/sections/ExperienceSection';
+import PersonalProjectsSection from '@/components/sections/PersonalProjectsSection';
 import WorkSection from '@/components/sections/WorkSection';
 import ContactLinks from '@/components/ui/ContactLinks';
 import { Navbar } from '@/components/ui/Navbar';
@@ -30,6 +31,7 @@ export default function Home() {
 
         <main id="main-content" tabIndex={-1}>
           <WorkSection />
+          <PersonalProjectsSection />
           <ExperienceSection />
           <AboutSection />
         </main>
