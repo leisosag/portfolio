@@ -14,7 +14,7 @@ const links = [
 
 export default function ContactLinks() {
   return (
-    <nav className="contact-links" aria-label="Contact links">
+    <nav className="contact__links" aria-label="Contact links">
       {links.map(({ label, href, icon }) => (
         <a key={label} href={href} aria-label={label} title={label}>
           <FontAwesomeIcon icon={icon} aria-hidden="true" />

@@ -138,25 +138,25 @@ const projects = [
 export default function WorkSection() {
   return (
     <Section sectionId="work" title="Selected Work">
-      <ul className="work-list">
+      <ul className="work__list">
         {projects.map(({ title, summary, technologies, details }) => (
           <li key={title}>
-            <article className="project-card">
+            <article className="work__card">
               <div>
                 <h3>{title}</h3>
-                <p className="project-summary">{summary}</p>
-                <ul className="technology-list" aria-label="Technologies">
+                <p className="work__summary">{summary}</p>
+                <ul className="work__technology-list" aria-label="Technologies">
                   {technologies.map((technology) => (
                     <li key={technology}>{technology}</li>
                   ))}
                 </ul>
               </div>
-              <details className="project-details">
+              <details className="work__details">
                 <summary aria-label={`Case study details for ${title}`}>
-                  <span className="case-toggle-icon" aria-hidden="true" />
+                  <span className="work__toggle-icon" aria-hidden="true" />
                   Case study details
                 </summary>
-                <div className="case-details-copy">
+                <div className="work__case-details">
                   {details.map(({ title, description }) => (
                     <div key={title}>
                       <h4>{title}</h4>

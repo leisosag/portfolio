@@ -1,3 +1,52 @@
+@media (width >= 57rem) {
+  .layout .sidebar {
+    padding-bottom: 1.25rem;
+  }
+
+  .sidebar > button {
+    flex: none;
+  }
+}
+
+@media (width >= 57rem) and (height >= 44rem) {
+  .sidebar {
+    min-height: calc(100dvh - var(--top-space) - var(--bottom-space));
+    justify-content: space-between;
+  }
+}
+
+@media (width >= 57rem) and (height < 54rem) {
+  .layout {
+    --top-space: clamp(2rem, 6dvh, 3.5rem);
+  }
+
+  .layout .sidebar {
+    gap: 1rem;
+  }
+
+  .sidebar .name {
+    font-size: clamp(3.1rem, 5.6vw, 4.25rem);
+  }
+
+  .sidebar :global(.role) {
+    margin-top: 0.75rem;
+  }
+
+  .sidebar :global(.section-nav) {
+    margin-top: 1.25rem;
+  }
+
+  .sidebar :global(.section-nav ul) {
+    row-gap: 0;
+  }
+}
+
+@media (width >= 57rem) and (height < 44rem) {
+  .layout .sidebar {
+    position: static;
+  }
+}
+
 @media (width < 57rem) {
   .sidebarIntro {
     align-self: stretch;
